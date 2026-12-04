@@ -777,11 +777,11 @@
       "toastFailedCreatePipeline": "Failed to create pipeline",
       "toastPipelineCreated": "Pipeline created",
       "toastNotLinkedToAccount": "Your profile is not linked to an account.",
-      "defaultPipelineName": "Sales Pipeline",
+      "defaultPipelineName": "Hilton Sales Pipeline",
       "defaultStages": {
-        "newLead": "New Lead",
-        "qualified": "Qualified",
-        "proposalSent": "Proposal Sent",
+        "newLead": "New Enquiry",
+        "qualified": "Demo / Showroom Visit",
+        "proposalSent": "Quote Sent",
         "negotiation": "Negotiation",
         "won": "Won"
       }

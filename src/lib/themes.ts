@@ -23,7 +23,9 @@ export const THEME_IDS = [
 
 export type ThemeId = (typeof THEME_IDS)[number];
 
-export const DEFAULT_THEME: ThemeId = "violet";
+// Hilton Fitness fork: the brand-red accent (retinted in hilton.css)
+// is the default for new accounts.
+export const DEFAULT_THEME: ThemeId = "rose";
 
 export const STORAGE_KEY = "wacrm.theme";
 
@@ -93,9 +95,9 @@ export const THEMES: ReadonlyArray<ThemeMeta> = [
   },
   {
     id: "rose",
-    name: "Rose",
-    tagline: "Bold and modern — D2C, creator-economy, lifestyle.",
-    swatch: "oklch(0.645 0.22 16)",
+    name: "Hilton Red",
+    tagline: "Hilton Fitness brand red — the default on this fork.",
+    swatch: "#dd1111",
   },
 ];
 

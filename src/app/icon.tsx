@@ -22,7 +22,7 @@ export default function Icon() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#7c3aed", // primary (Hostinger-aligned purple)
+          background: "#dd1111", // Hilton Fitness brand red (primary)
           borderRadius: 6,
         }}
       >

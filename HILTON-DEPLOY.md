@@ -10,6 +10,7 @@ live instance.
 | Change | File |
 | --- | --- |
 | App name "Hilton Fitness Sales CRM" in page titles and the sidebar | `src/app/layout.tsx` |
+| Sidebar shows the HILTON FITNESS SYSTEMS wordmark | `public/hilton-logo.svg`, `src/components/layout/sidebar.tsx` |
 | Brand red `#dd1111` as the default accent (Hilton wordmark red, `#fbb701` as the secondary chart colour) | `src/app/hilton.css`, `src/lib/themes.ts` |
 | Brand-red browser-tab icon | `src/app/icon.tsx` |
 | Default pipeline "Hilton Sales Pipeline": New Enquiry / Demo · Showroom Visit / Quote Sent / Negotiation / Won | `messages/en.json` |
@@ -26,6 +27,12 @@ Notes:
   the red theme "Rose" in English.
 - Other accents (Violet, Emerald, Cobalt, Amber) are still selectable; red is
   the default for new accounts.
+- The wordmark is Hilton Fitness Systems' own logo, taken from
+  hiltonfitness.com (the 499x142 PNG from their media library, no SVG exists
+  on the site). It is wrapped in an SVG file so it ships as a text asset with
+  the image embedded, and sits on a white chip in the sidebar so it stays
+  legible in both light and dark mode. The logo red is `#ae1817`, slightly
+  deeper than the `#dd1111` accent taken from the site's own UI colours.
 
 ## Deploy checklist
 

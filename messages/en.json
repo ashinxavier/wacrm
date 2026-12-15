@@ -17,7 +17,7 @@
     "linkInvalid": "That link couldn’t be used to sign you in. If you were confirming your email, it may already be verified — just sign in below. For a password reset, request a new link and open it in the same browser you requested it from."
   },
   "Sidebar": {
-    "title": "CRM Template for WhatsApp",
+    "title": "Hilton Fitness Sales CRM",
     "primaryNav": "Primary",
     "dashboard": "Dashboard",
     "inbox": "Inbox",
@@ -777,11 +777,11 @@
       "toastFailedCreatePipeline": "Failed to create pipeline",
       "toastPipelineCreated": "Pipeline created",
       "toastNotLinkedToAccount": "Your profile is not linked to an account.",
-      "defaultPipelineName": "Sales Pipeline",
+      "defaultPipelineName": "Hilton Sales Pipeline",
       "defaultStages": {
-        "newLead": "New Lead",
-        "qualified": "Qualified",
-        "proposalSent": "Proposal Sent",
+        "newLead": "New Enquiry",
+        "qualified": "Demo / Showroom Visit",
+        "proposalSent": "Quote Sent",
         "negotiation": "Negotiation",
         "won": "Won"
       }

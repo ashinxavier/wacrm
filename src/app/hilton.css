@@ -1,0 +1,17 @@
+/* Hilton Fitness brand accents.
+   Imported after globals.css so these tokens win over the stock
+   palette. The theme id stays "rose" because the picker labels live
+   in the message catalogues (themes.rose.*) for every locale. */
+html[data-theme="rose"] {
+  --primary: #dd1111;
+  --primary-foreground: #ffffff;
+  --primary-hover: #bf0f0f;
+  --primary-soft: rgb(221 17 17 / 0.12);
+  --primary-soft-2: rgb(221 17 17 / 0.22);
+  --ring: #dd1111;
+  --chart-1: #dd1111;
+  --chart-2: #fbb701;
+  --sidebar-primary: #dd1111;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-ring: #dd1111;
+}
